@@ -48,7 +48,7 @@ def main():
     visualization = torchvision.transforms.functional.to_pil_image(torch.clamp(visualization, 0, 1))
     fname = "demo_output.png"
     visualization.save(fname)
-    print('Visualization save in '+fname)
+    print('Visualization saved in '+fname)
     
 
 if __name__=="__main__":

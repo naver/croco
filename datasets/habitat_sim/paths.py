@@ -116,7 +116,7 @@ def list_scenes_available(base_output_dir, scenes_dataset_paths=SCENES_DATASET):
     scenes_data += list_scenes(base_output_dir=os.path.join(base_output_dir, "habitat-test-scenes"),
                                 base_path=scenes_dataset_paths["habitat-test-scenes"])
 
-    # ReplicaCAD (baked lightning)
+    # ReplicaCAD (baked lighting)
     scenes_data += list_replica_cad_baked_lighting_scenes(base_output_dir=base_output_dir)
 
     # ScanNet

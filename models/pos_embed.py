@@ -143,7 +143,7 @@ except ImportError:
                 * tokens: batch_size x nheads x ntokens x dim
                 * positions: batch_size x ntokens x 2 (y and x position of each token)
             output:
-                * tokens after appplying RoPE2D (batch_size x nheads x ntokens x dim)
+                * tokens after applying RoPE2D (batch_size x nheads x ntokens x dim)
             """
             assert tokens.size(3)%2==0, "number of dimensions should be a multiple of two"
             D = tokens.size(3) // 2

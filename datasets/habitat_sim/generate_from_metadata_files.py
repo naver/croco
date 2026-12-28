@@ -13,7 +13,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--input_dir", required=True)
     parser.add_argument("--output_dir", required=True)
-    parser.add_argument("--prefix", default="", help="Commanline prefix, useful e.g. to setup environment.")
+    parser.add_argument("--prefix", default="", help="Commandline prefix, useful e.g. to setup environment.")
     args = parser.parse_args()
 
     input_metadata_filenames = glob.iglob(f"{args.input_dir}/**/metadata.json", recursive=True)

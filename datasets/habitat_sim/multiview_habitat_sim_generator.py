@@ -68,7 +68,7 @@ def compute_pointcloud_overlaps_scikit(pointcloud1, pointcloud2, distance_thresh
 
 def _append_camera_parameters(observation, hfov, camera_location, camera_rotation):
     """
-    Add camera parameters to the observation dictionnary produced by Habitat-Sim
+    Add camera parameters to the observation dictionary produced by Habitat-Sim
     In-place modifications.
     """
     R_cam2world, t_cam2world = compute_camera_pose_opencv_convention(camera_location, camera_rotation)
