@@ -133,7 +133,7 @@ class FlowMetrics(nn.Module):
         
 ############## metrics per dataset
 ## we update the average and maintain the number of pixels while adding data batch per batch 
-## at the beggining, call reset()
+## at the beginning, call reset()
 ## after each batch, call add_batch(...)
 ## at the end: call get_results()
 

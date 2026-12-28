@@ -34,7 +34,7 @@ class RandomCropPair(torchvision.transforms.RandomCrop):
         return img1, img2
 
 class ColorJitterPair(torchvision.transforms.ColorJitter): 
-    # can be symmetric (same for both images) or assymetric (different jitter params for each image) depending on assymetric_prob  
+    # can be symmetric (same for both images) or asymmetric (different jitter params for each image) depending on assymetric_prob  
     def __init__(self, assymetric_prob, **kwargs):
         super().__init__(**kwargs)
         self.assymetric_prob = assymetric_prob
@@ -56,7 +56,7 @@ class ColorJitterPair(torchvision.transforms.ColorJitter):
             self.brightness, self.contrast, self.saturation, self.hue
         )
         img1 = self.jitter_one(img1, fn_idx, brightness_factor, contrast_factor, saturation_factor, hue_factor)
-        if torch.rand(1) < self.assymetric_prob: # assymetric:
+        if torch.rand(1) < self.assymetric_prob: # asymmetric:
             fn_idx, brightness_factor, contrast_factor, saturation_factor, hue_factor = self.get_params(
                 self.brightness, self.contrast, self.saturation, self.hue
             )

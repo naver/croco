@@ -5,7 +5,7 @@ All commands should be launched from the root directory.
 
 ### Simple inference example
 
-We provide a simple inference exemple for CroCo-Stereo and CroCo-Flow in the Totebook `croco-stereo-flow-demo.ipynb`.
+We provide a simple inference example for CroCo-Stereo and CroCo-Flow in the Notebook `croco-stereo-flow-demo.ipynb`.
 Before running it, please download the trained models with:
 ```
 bash stereoflow/download_model.sh crocostereo.pth

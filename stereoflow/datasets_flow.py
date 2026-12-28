@@ -393,9 +393,9 @@ def readFlowFile(filename):
     """
     readFlowFile(<FILENAME>) reads a flow file <FILENAME> into a 2-band np.array.
     if <FILENAME> does not exist, an IOError is raised.
-    if <FILENAME> does not finish by '.flo' or the tag, the width, the height or the file's size is illegal, an Expcetion is raised.
+    if <FILENAME> does not finish by '.flo' or the tag, the width, the height or the file's size is illegal, an Exception is raised.
     ---- PARAMETERS ----
-        filename: string containg the name of the file to read a flow
+        filename: string containing the name of the file to read a flow
     ---- OUTPUTS ----
         a np.array of dimension (height x width x 2) containing the flow of type 'float32'
     """
@@ -429,7 +429,7 @@ def writeFlowFile(flow,filename):
     if <FILENAME> does not finish with '.flo' or the flow has not 2 bands, an Exception is raised.
     ---- PARAMETERS ----
         flow: np.array of dimension (height x width x 2) containing the flow to write
-        filename: string containg the name of the file to write a flow
+        filename: string containing the name of the file to write a flow
     """
     
     # check filename
